@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SOUND Music Platform
 
 Procedural PHP + simple `mysqli_query()` (no OOP, no prepared statements).
@@ -43,3 +44,7 @@ project/
 ## Troubleshooting
 
 If a page shows a database error, check Apache `error_log`. Failed queries are logged via `db_query()` in `includes/functions.php`.
+=======
+# Sound
+Music full stack website HTML , CSS , Javascript , PHP
+>>>>>>> 20a4a9ac50e7996171f9f3ce397c1d15917b2c5b
